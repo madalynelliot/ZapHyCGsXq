@@ -1,0 +1,15 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Find the maximum number in the list
+max_num = max(random_list)
+
+# Sort the list in ascending order
+sorted_list = sorted(random_list)
+
+# Print out the results
+print("Random list:", random_list)
+print("Maximum number:", max_num)
+print("Sorted list:", sorted_list)
